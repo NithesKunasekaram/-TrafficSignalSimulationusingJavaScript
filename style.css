@@ -1,0 +1,38 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-div {
+    border: 2px solid;
+    padding: 10px;
+}
+
+button {
+    border-radius: 50px;
+    padding: 50px;
+}
+
+#btn1 {
+    border-color: red;
+}
+
+#btn2 {
+    border-color: yellow;
+}
+
+#btn3 {
+    border-color: green;
+}
+
+#startbtn , #stopbtn {
+    margin: 10px;
+    font-size: larger;
+    border: 5px double;
+    
+}
+
+
